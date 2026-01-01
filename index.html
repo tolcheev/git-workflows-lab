@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QA Board · Git workshop</title>
+  <link rel="stylesheet" href="board.css">
+  <script src="board.js" defer></script>
+</head>
+<body>
+  <main class="workspace">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Git workshop / учебный проект</p>
+        <h1 id="board-title">QA Borad</h1>
+        <p class="intro">Проверки перед релизом. Измените код, сохраните коммит и обновите страницу.</p>
+      </div>
+      <p class="version">Версия <span id="version">1.0.0</span></p>
+    </header>
+    <section class="toolbar" aria-label="Настройки доски">
+      <p id="result-count" role="status" aria-live="polite"></p>
+      <label id="severity-control" hidden>Severity
+        <select id="severity-filter">
+          <option value="all">Все уровни</option>
+          <option value="critical">Critical</option>
+          <option value="high">High</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+        </select>
+      </label>
+      <span id="view-mode">Обычный вид</span>
+    </section>
+    <section id="board" class="board" aria-label="Задачи QA"></section>
+    <footer>Откройте WORKSHOP.md в редакторе. После переключения ветки обновите эту страницу.</footer>
+  </main>
+</body>
+</html>

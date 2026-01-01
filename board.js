@@ -1,7 +1,7 @@
 "use strict";
 
 const boardSettings = {
-  boardTitle: "QA Borad",
+  boardTitle: "QA Board / Release checks",
   severityFilter: false,
   compactMode: false,
 };
